@@ -1,0 +1,226 @@
+:root {
+	--gap: 28px;
+	--gap-backtotop: 28px;
+	--gap-box: 16px;
+	--duration: 0.4s;
+	--cubic: cubic-bezier(0.59, 0.29, 0.15, 0.93);
+
+	--max-width-page: 2560px;
+	--container: 1198px;
+	--max-width-container: calc(1198px + (var(--gap) * 2)); 
+	
+	--height-header: 100px;
+	--height-timeline: 150px;
+	--height-menu-header: 66px;
+	--backtotop: calc(var(--max-width-page) - (calc(var(--max-width-page) - var(--max-width-container))));
+
+	--bd-radius: 40px;
+	--paddingtop-sc: 190px;
+
+	//Columms
+	--grid-columns: repeat(12, 1fr);
+	--grid-columns-span: 1 / span 12;
+
+	//Colors 
+	--blue-cl: #0328EE;
+	--navi-cl: #010D50;
+	--ocean-cl: #031FB4;
+	--darkblue-cl: #010725;
+	--white-cl: #FFFFFF;
+	--black-cl: #000000;
+	--red-cl: #ee0303;
+	--hover-btn: #00116A;
+	--btn-cl-opacity: rgba(255, 255, 255, 0.1);
+	--grey-lighter-opacity: rgba(255, 255, 255, 0.3);
+
+	--button-height: 70px;
+	// --subscribe-height: 64px;
+	--download-header-height: 56px;
+	// --tagbtn-height: 36px;
+	// --tabbtn-height: 40px;
+	--button-border: 80px;
+	// --infobox-border: 40px;
+	--tag-btn-height: 36px;
+	// Font-size, Line-height, Letter Spacing for Web
+	--fs-h1: 6.6rem;
+	--lh-h1: 8rem;
+	--letter-spacing-h1: -1px;
+
+	--fs-h2: 4.2rem;
+	--lh-h2: 5.5rem;
+	--letter-spacing-h2: 0px;
+
+	--fs-h3: 1.8rem;
+	--lh-h3: 2.6rem;
+	--letter-spacing-h3: 0.9px;
+
+	--fs-text-btn: 1.6rem;
+	--lh-text-btn: 1.6rem;
+	--letter-spacing-text-btn: 1.6px;
+	
+	--fs-body: 1.8rem;
+	--lh-body: 3.2rem;
+	--letter-spacing-body: 0px;
+	
+	--fs-body-small: 1.6rem;
+	--lh-body-small: 2.6rem;
+	--letter-spacing-body-small: 0px;
+
+	--fs-text-menu: 1.4rem;
+	--lh-text-menu: 1.6rem;
+	--letter-spacing-text-menu: 1.4px;
+
+	--fs-text-tag: 1.4rem;
+	--lh-text-tag: 1.8rem;
+	--letter-spacing-text-tag: 0.7px;
+
+	--fs-product: 2.2rem;
+	--lh-product: 3.1rem;
+	--letter-spacing-product: 0px;
+
+	--fs-navmobile: 2.6rem;
+	--lh-navmobile: 100%;
+	--letter-spacing-navmobile: 0.14rem;
+
+	--fs-author-info: 1.6rem;
+	--lh-author-info: 1.8rem;
+	--letter-spacing-author-info: 0.8px;
+
+	--fs-timeline: 2.8rem;
+	--lh-timeline: 3rem;
+	--letter-spacing-timeline: 0.28px;
+
+	--fs-text-feature: 1.8rem;
+	--lh-text-feature: 2rem;
+	--letter-spacing-text-feature: 0px;
+
+	--fs-heading-blog: 2.8rem;
+	--lh-heading-blog: 4rem;
+	--letter-spacing-heading-blog: 0.28px;
+
+	--fs-quote: 2.2rem;
+	--lh-quote: 3.8rem;
+	--letter-quote: 0%;
+
+	--fs-contact: 1.8rem;
+	--lh-contact: 2.9rem;
+	--letter-contact: 0%;
+
+	--fs-token-category: 1.6rem;
+	--lh-token-category: 1.8rem;
+	--letter-token-category: 1px;
+
+	--fs-token-coin: 1.8rem;
+	--lh-token-coin: 2rem;
+	--letter-token-coin: 0%;
+
+	--fs-token-symbol: 1.2rem;
+	--lh-token-symbol: 1.2rem;
+	--letter-token-symbol: 0.6px;
+
+	--fs-notfound-title: 18rem;
+	--lh-notfound-title: 16rem;
+	--letter-token-symbol: 0%;
+
+	--fs-faq: 6.6rem;
+	--lh-faq: 8rem;
+	--letter-faq: -1px;
+
+	--fs-faq-text: 2.8rem;
+	--lh-faq-text: 3rem;
+	--letter-faq-text: 0.28px;
+
+	--fs-download: 2.8rem;
+	--lh-download: 3.6rem;
+	--letter-spacing-download: 0px;
+
+	--fs-input: 1.8rem;
+	--lh-input: 2.7rem;
+	--letter-spacing-input: 0%;
+
+	//Responsive
+	@include md {
+		--max-width-container: 1140px;
+
+		--fs-heading-blog: 2.2rem;
+		--lh-heading-blog: 3.1rem;
+		--letter-spacing-heading-blog: 0.28px;
+	}
+
+	//Mobile
+	@include sm {
+		--max-width-container: 960px;
+		--section-padding: 90px;
+
+		--paddingtop-sc: 130px;
+		--container-padding: 15px;
+		--gap: 16px;
+		//Mobile height
+		--tabbtn-height: 48px;
+		--subscribe-height: 70px;
+		--header-height: 72px;
+		--download-header-height: 70px;
+		--tagbtn-height: 18px;
+
+// --max-width-container: 720px; // hoặc max-width: 100% tuỳ yêu cầu
+	
+		--fs-h1: 3.8rem;
+		--lh-h1: 4.6rem;
+		--letter-spacing-h1: -1px;
+
+		--fs-h2: 2.8rem;
+		--lh-h2: 3.6rem;
+		--letter-spacing-h2: 0px;
+	
+		--fs-h3: 1.8rem;
+		--lh-h3: 2.6rem;
+		--letter-spacing-h3: 0.9px;
+
+		--fs-body: 1.6rem;
+		--lh-body: 2.6rem;
+		--letter-spacing-body: 0px;
+
+		--fs-text-btn: 1.6rem;
+		--lh-text-btn: 1.6rem;
+		--letter-spacing-text-btn: 1.6px;
+		
+		--fs-body-small: 1.6rem;
+		--lh-body-small: 2.6rem;
+		--letter-spacing-body-small: 0px;
+	
+		--fs-text-menu: 1.4rem;
+		--lh-text-menu: 1.6rem;
+		--letter-spacing-text-menu: 1.5%;
+
+		--fs-text-tag: 1.4rem;
+		--lh-text-tag: 1.8rem;
+		--letter-spacing-text-tag: 0.7px;
+
+		--fs-timeline: 2.4rem;
+		--lh-timeline: 3.2rem;
+		--letter-spacing-timeline: 0px;
+
+		--fs-quote: 1.6rem;
+		--lh-quote: 2.6rem;
+		--letter-quote: 0%;
+
+		--fs-faq-text: 1.8rem;
+		--lh-faq-text: 2.6rem;
+		--letter-faq-text: 0.28px;
+	}
+	@include xs{
+		--fs-faq: 3.8rem;
+		--lh-faq: 4.6rem;
+		--letter-faq: -1px;
+	}
+	@include xxs{
+		--fs-notfound-title: 12rem;
+		--lh-notfound-title: 12rem;
+		--letter-token-symbol: 0%;
+	}
+	@include xxxs{
+		--fs-author-info: 1.2rem;
+		--lh-author-info: 1.4rem;
+		--letter-spacing-author-info: 0.8px;
+	}
+}

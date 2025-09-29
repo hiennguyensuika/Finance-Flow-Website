@@ -1,0 +1,263 @@
+.header {
+    width: 100%;
+    height: var(--height-header);
+    @include display-flex-center;
+    position: fixed;
+    z-index: 500;
+    background: transparent;
+    transition: var(--duration);
+    // padding: 63px 0px 63px;
+    
+    &.--active {
+        background-color: var(--navi-cl);
+        // z-index: 500;
+    }
+
+    &.--nav-cl{
+        background-color: var(--darkblue-cl);
+    }
+
+    .container {
+        @include display-flex-space-btw;
+    }
+    &__leftside {
+        @include display-flex-center;
+
+        .header__logo {
+            position: relative;
+            &::after{
+                @include pseudo (1px, var(--height-menu-header), var(--navi-cl));
+                right: -35px;
+                top: -50%;
+                @include md {
+                    display: none;
+                }
+            }
+        }
+        .header__menu {
+            ul {
+                display: flex;
+                align-items: center;
+                // gap: 27px;
+                margin-left: 67px;
+              
+                li:not(:first-child) {
+                    padding-left: 27px;
+                }
+
+                /* Option 1 - Sliding for menu */
+                // li {
+                //     a{
+                //         position: relative;
+                //         &::after {
+                //             @include header-after;
+                //             bottom: 0px;
+                //             left: 0px;
+                //             margin-bottom: -5px;
+                //             position: absolute;
+                //             transform: scaleX(0);
+                //             transform-origin: left;
+                //             //  @include transition(0.4s);
+                //             transition: 0.4s cubic-bezier(.4, .83, .44, .74);
+                //         }
+                //     &:hover{
+                //         &::after{
+                //             transform: scaleX(100%);
+                //             }
+                //         }
+                //     }
+                // }   
+                
+                /* Option 2 - Sliding for menu */
+                li a {
+                    position: relative;
+                }
+                li a {
+                    &.--active {
+                            border-bottom: 2px solid var(--white-cl);
+                            width: 100%;
+                            padding-bottom: 3px;
+                            &::after{
+                            display: none;
+                        }
+                    }
+                }
+                li a::after {
+                    @include header-after;
+                    bottom: 0;
+                    left: 0;
+                    margin-bottom: -5px;
+                    background-color: var(--white-cl);
+                    transform: scaleX(0);
+                    transform-origin: left;
+                    transition: 0.4s cubic-bezier(.4, .83, .44, .74);
+                }
+            
+                li a:hover::after {
+                    transform: scaleX(100%);
+                }
+
+                .header__button {
+                    display: none;
+
+                    // @include md {
+                    //     display: block;
+                    //     z-index: 3;
+                    //     @include display-flex-center;
+                    //     width: 300px;
+
+                    //     a {
+                    //         text-align: center;
+                    //     }
+                    // }
+                }
+
+                @include md {
+                    display: none;
+                    // flex-direction: column;
+                    // position: absolute;
+                    // border: none;
+                    // height: 100vh;
+                    // width: 100vw;
+                    // left: 0;
+                    // top: 0;
+                    // padding-left: 0px;
+                    // justify-content: center;
+                    // background-color: #010725;
+                    // transform: translateY(-100%);
+                    // gap: 40px;
+                  
+                    // li {
+                    //     a {
+                    //         padding: 20px 0px;
+                    //         font-size: var(--fs-text-menu-mb);
+                    //         letter-spacing: var(--letter-spacing-text-menu-mb);
+                    //     }
+                    // }
+
+                    img {
+                        position: absolute;
+                        z-index: 0;
+                        width: 100%;
+                        transform: translateY(-100%);
+                        @include transition(0.4s);
+                    }
+
+                    @include transition(0.4s);
+
+                    &.--show-menu {
+                        @include transition(0.4s);
+                        transform: initial;
+
+                        img {
+                            transform: initial;
+                        }
+                    }
+                }
+
+                img {
+                    display: none;
+
+                    @include md {
+                        display: block;
+                    }
+                }
+            }
+
+            @include sm {
+                // display: none;
+            }
+        }
+    }
+
+    .header__button {
+        padding: 20px 32px;
+
+        @include md {
+            display: none;
+        }
+    }
+    
+    .header__burger {
+            background-color: var(--blue-cl);
+            height: 45px;
+            width: 45px;
+            border-radius: 100%;
+            display: none;
+            @include transition(0.4s);
+            z-index: 3;
+            position: relative;
+            cursor: pointer;
+    
+            .header__burger-line {
+                height: 2px;
+                background-color: var(--white-cl);
+                width: 25px;
+                position: relative;
+                @include transition(0.4s);
+                display: block;
+    
+                &::after {
+                    @include pseudo(25px, 2px, var(--white-cl));
+                    @include transition(0.4s);
+                    top: -7px;
+                }
+
+                &::before {
+                    @include pseudo(25px, 2px, var(--white-cl));
+                    @include transition(0.4s);
+                    top: 7px;
+                }
+
+                &.--active {
+                    width: 24px;
+                    height: 2.5px;
+                    position: absolute;
+                    display: block;
+                    background: transparent;
+                    opacity: 1;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    @include transition(0.4s);
+            
+                    &::after {
+                        top: 0px;
+                        transform: rotate(-45deg);
+                    }
+            
+                    &::before {
+                        top: 0px;
+                        transform: rotate(45deg);
+                    }
+                }
+            }
+    
+            @include md {
+                @include display-flex-center;
+            }
+    
+            &:hover {
+                background: var(--hover-btn);
+        }
+    }
+
+    @include sm {
+        align-items: center;
+        padding-bottom: 1px;
+    }
+    
+    .progressbar__container {
+        width: 100%;
+        height: 4px;
+        position: absolute;
+        bottom: 0;
+
+        .progressbar {
+            background: var(--blue-cl);
+            height: 100%;
+            width: 0;
+        }
+    }
+}
+

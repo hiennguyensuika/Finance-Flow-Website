@@ -1,0 +1,66 @@
+html {
+	font-size: 62.5%; //1rem = 10px
+	
+	/* Scroll Bar */
+	/* width */
+	::-webkit-scrollbar {
+		width: 8px;
+		background: var(--darkblue-cl);
+		display: none;
+	}
+
+	/* Handle */
+	// ::-webkit-scrollbar-thumb {
+	// 	background: var(--blue-cl);
+	// }
+
+	// /* Handle on hover */
+	// ::-webkit-scrollbar-thumb:hover {
+	// 	background: var(--ocean-cl);
+	// 	cursor: pointer;
+	// }
+
+	body {
+		width: 100%;
+		max-width: var(--max-width-page);
+		overflow-x: hidden;
+		// overflow-y: hidden;
+		margin: auto;
+		scroll-behavior: smooth;
+		font-family: pb;
+		font-size: var(--fs-bodytext);
+		line-height: var(--lh-bodytext);
+
+		.scrollbar {
+				background-color: #F5F5F5;
+				float: left;
+				height: 300px;
+				margin-bottom: 25px;
+				margin-left: 22px;
+				margin-top: 40px;
+				width: 65px;
+				overflow-y: scroll;
+			}
+		
+			.force-overflow {
+				min-height: 450px;
+			}
+
+		// &.--disable-scroll {
+		// 	height: 100vh;
+		// 	overflow: hidden;
+		// }
+
+		// .main{
+		// 	padding-top: var(--height-header);
+		// }
+		.container {
+			width: 100%;
+			max-width: var(--max-width-container);
+			padding-left: var(--gap);
+			padding-right: var(--gap);
+			margin-right: auto;
+			margin-left: auto;
+		}
+	}
+}

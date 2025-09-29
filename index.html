@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 , maximum-scale=1.0, user-scalable=0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <title>FinanceFlow - CFD Circle | Đào tạo lập trình thực chiến</title>
+
+    <meta name="title" content="FinanceFlow - CFD Circle | Đào tạo lập trình thực chiến" />
+    <meta name="description" content="FinanceFlow là dự án được hoàn thành trong khoá học lập trình front-end Web Responsive tại CFD Circle" />
+    <meta name="keyword" content="" />
+
+    <link rel="canonical" href="https://cfdcircle.vn" />
+    <!-- <link rel="icon" href="img/facebook.svg"> -->
+
+    <!-- Meta Tag Facebook -->
+    <meta property="og:locale" content="en" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="FinanceFlow - CFD Circle | Đào tạo lập trình thực chiến" />
+    <meta property="og:description" content="FinanceFlow là dự án được hoàn thành trong khoá học lập trình front-end Web Responsive tại CFD Circle" />
+    <meta property="og:url" content="https://cfdcircle.vn" />
+    <meta property="og:site_name" content="CFD Circle" />
+    <!-- the specified image as the thumbnail when the page is shared. -->
+    <meta property="og:image" content="thumbnail-facebook.jpg" />
+
+    <!-- Meta Tag Twitter -->
+    <meta name="twitter:card" content="" />
+    <meta name="twitter:site" content="" />
+    <meta name="twitter:title" content="" />
+    <meta name="twitter:description" content="" />
+    <meta name="twitter:image" content="" />
+    <!-- **check if needed to put in info like Facebook meta tag -->
+
+    <link rel="stylesheet" href="./dest/style.min.css">
+    <link rel="stylesheet" href="./dest/fonts.css">
+    <!-- <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css"> -->
+</head>
+
+<body class="homepage" id="home">
+    <div class="loading">
+        <p class="loading__title --textbody">Finance Flow</p>
+        <div class="loading__inner">
+            <div class="loading__inner-progress" style="width:100%"></div>
+        </div>
+        <span class="loading__percent --textbody">100%</span>
+    </div> 
+    <div class="progressbar"></div>
+    <div class="scrollbar" id="style-1">
+        <div class="force-overflow"></div>
+    </div>
+    <!-- Menu Mobile -->
+    <nav class="menumobile">
+        <img src="img/blur-general.png" class="blur-img" alt="">
+        <ul class="header__menu --nav">
+            <li><a href="index.html">home</a></li>
+            <li><a href="about.html">about</a></li>
+            <li><a href="pricing.html">pricing</a></li>
+            <li><a href="tokens.html">tokens</a></li>
+            <li><a href="blog.html">blog</a></li>
+            <li><a href="contact.html">contact us</a></li>
+            <div class="header__button --btn --download-header">
+                <a target="_blank" href="https://cfdcircle.vn/">Download App</a>
+            </div>
+        </ul>
+    </nav>
+
+    <header class="header">
+        <div class="container">
+            <div class="header__leftside">
+                <a href="index.html" class="header__logo">
+                    <!-- <picture>
+                            <source media="(max-width: 991.98px)" srcset="img/logo-header-mobile.svg" />
+                            <source media="(min-width: 800px)" src="img/logo-header.svg" />
+                            <img src="img/logo-header.svg" alt="Logo" />
+                    </picture> -->
+                    <!-- Only need img tag , <picture> is for big pic like hero -->
+                    <img src="img/logo-header.svg" alt="Logo"/>
+                </a>
+                <div class="header__menu --btn-menu">
+                    <ul class="menu">
+                        <li><a href="./index.html" class="menu-btn --active">Home</a></li>
+                        <li><a id="about" href="./about.html">About</a></li>
+                        <li><a href="./pricing.html">Pricing</a></li>
+                        <li><a href="./tokens.html">Tokens</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="./contact.html">Contact Us</a></li>
+                        <img src="img/blurmenu-mb.png" />
+                    </ul>
+                </div>
+            </div>
+            <div class="header__button --btn --download-header">
+                <a target="_blank" href="https://cfdcircle.vn/">Download App</a>
+            </div>
+            <div class="header__burger">
+                <span class="header__burger-line"></span>
+            </div> 
+        </div>
+    </header>
+
+    <!-- Main -->
+    <main class="main">
+        <!-- Section Hero -->
+        <section class="schero">
+            <div class="container">
+                <img  src="img/blur__header.png" class="blur__header"/>
+                <div class="schero__leftside">
+                    <div class="textbox">
+                        <h1 class="heading --h1">
+                            Buy, trade, and hold 
+                            350+ cryptocurrencies
+                        </h1>
+                        <p class="description --textbody ">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Feugiat nulla suspendisse tortor aenean dis placerat.
+                        </p>
+                    </div>
+                    <div class="buttons">
+                        <a target="_blank" href="https://cfdcircle.vn/" class="buttons__main --text-btn --btn-main" >Download App</a>
+                        <a href="https://cfdcircle.vn/" class="buttons__grey --text-btn --btn-main-grey">View Pricing</a>
+                    </div>
+                </div>
+                <picture class="schero__earth">
+                    <!-- <source media="(max-width: 992px)" src="img/blue-earth-mobile.png"/> -->
+                    <img src="img/earth.png" class="earth" alt="Logo" />
+                    <img src="img/blur-earth.png" class="blur__earth"/>
+                </picture>
+            </div>
+        </section>
+    
+        <!-- Section Company -->
+        <section class ="sccompany">
+            <div class="container">
+                <p class="company-title --textbody --title">Finance flow has been featured on</p>
+                <div class="company-logos">
+                    <img srcset="img/company-logo1.svg" alt="company-logo">
+                    <img srcset="img/company-logo2.svg" alt="company-logo">
+                    <img srcset="img/company-logo3.svg" alt="company-logo">
+                    <img srcset="img/company-logo4.svg" alt="company-logo">
+                    <img srcset="img/company-logo5.svg" alt="company-logo">
+                </div>
+            </div>
+        </section>
+    
+        <!-- Section Build -->
+        <section class="scbuild">
+            <!-- <div class="blur-img">
+                <img src="img/blur-general.png" alt="">
+            </div> -->
+            <img src="img/blur-general.png" class="blur-img" alt="">
+            <div class="container">
+                <div class="textbox --top">
+                    <h2 class="heading --h2">Build your crypto portfolio</h2>
+                    <p class="description --textbody">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Feugiat nulla suspendisse tortor aene.</p>
+                </div>
+
+                <div class="portfolio__lists">
+                    <div class="portfolio__list-item">
+                        <img src="img/icon-send&receive.svg" alt="" class="general-logo">
+                        <div class="textbox">
+                            <h3 class="heading --h3">send & receive</h3>
+                            <p class="description --textbody-small">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Feugiat nulla suspendisse tortor aene.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="portfolio__list-item">
+                        <img src="img/icon-secure-wallet.svg" alt="" class="general-logo">
+                        <div class="textbox">
+                            <h3 class="heading --h3">100% Secure Wallet</h3>
+                            <p class="description --textbody-small">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Feugiat nulla suspendisse tortor aene.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="portfolio__list-item">
+                        <div class="textbox">
+                            <h3 class="heading --h3">iOS & Android App</h3>
+                            <p class="description --textbody-small">Lorem ipsum dolor sit amet, consectetur adipiscing elit. In amet, morbi non at sed neque.
+                            </p>
+                        </div>
+                        <picture class="iphone14">
+                            <source media="(max-width: 1200px)" srcset="img/img-iphone14-mobile.png" />
+                            <img src="img/img-iphone14.png" alt="" class="iphone14-img">
+                        </picture>
+                    </div>
+                    <div class="portfolio__list-item">
+                        <img src="img/icon-trading-charts.svg" alt="" class="general-logo">
+                        <div class="textbox">
+                            <h3 class="heading --h3">Trading Charts</h3>
+                            <p class="description --textbody-small">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Feugiat nulla suspendisse tortor aene.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="portfolio__list-item">
+                        <img src="img/icon-real-time-trading.svg" alt="" class="general-logo">
+                        <div class="textbox">
+                            <h3 class="heading --h3">Real Time Trading</h3>
+                            <p class="description --textbody-small">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Feugiat nulla suspendisse tortor aene.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <a target="_blank" href="https://cfdcircle.vn/" class="buttons__main --text-btn --btn-main">Download App</a>
+            </div>
+        </section>
+
+        <!-- Section Earn -->
+        <section class="scearn">
+            <div class="container">
+                <div class="scearn__top">
+                    <picture class="scearn__top-img">
+                        <source media="(max-width: 1024px)" srcset="img/two-iphone-mobile.png"/>
+                        <img src="img/two-iphone.png" alt="" class="two-iphone"/>
+                    </picture>
+                    <div class="scearn__top-content">
+                        <div class="textbox">
+                            <h2 class="heading --h2">Earn daily rewards on your idle tokens</h2>
+                            <p class="description --textbody">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Feugiat nulla suspendisse tortor aene.</p>
+                        </div>
+                        <div class="information__text">
+                            <div class="information__text-item">
+                                <img src="img/icon-market.svg" alt="item-logo" class="item-logo">
+                                <p class="item-desc --textbody">Lowest fees in market</p>
+                            </div>
+                            <div class="information__text-item">
+                                <img src="img/icon-transactions.svg" alt="item-logo" class="item-logo">
+                                <p class="item-desc --textbody">Fast and secure transactions</p>
+                            </div>
+                            <div class="information__text-item">
+                                <img src="img/icon-encryption.svg" alt="item-logo" class="item-logo">
+                                <p class="item-desc --textbody">256-bit secure encryption</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="blur-earn">
+                    <source media="(max-width: 992px)" src="img/blur-img-two-iphone.png" />
+                    <img src="img/blur-general.png" alt="blur-img">
+                </div> -->
+                <img src="img/blur-general.png" class="blur-earn" alt="blur-img">
+                <div class="scearn__bottom">
+                    <div class="scearn__bottom-content">
+                        <div class="textbox">
+                            <h2 class="heading --h2">Earn daily rewards on your idle tokens</h2>
+                            <p class="description --textbody">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Feugiat nulla
+                                suspendisse tortor aene.</p>
+                        </div>
+                        <div class="information__text">
+                            <div class="information__text-item">
+                                <img src="img/icon-private.svg" alt="item-logo" class="item-logo">
+                                <p class="item-desc --textbody">100% Private data</p>
+                            </div>
+                            <div class="information__text-item">
+                                <img src="img/icon-guarantee.svg" alt="item-logo" class="item-logo">
+                                <p class="item-desc --textbody">99.99% Uptime guarantee</p>
+                            </div>
+                            <div class="information__text-item">
+                                <img src="img/icon-support.svg" alt="item-logo" class="item-logo">
+                                <p class="item-desc --textbody">24/7 Dedicated support</p>
+                            </div>
+                        </div>
+                    </div>
+                    <picture class="scearn__bottom-img">
+                        <source media="(max-width: 1024px)" srcset="img/laptop-mobile.svg" />
+                        <img src="img/laptop.svg" alt="" class="laptop"/>
+                    </picture>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Explore -->
+        <section class="scexplore">
+            <div class="container">
+                <div class="scexplore__leftside">
+                    <div class="textbox">
+                        <h2 class="heading --h2">
+                            Explore endless possibilities with FinanceFlow
+                        </h2>
+                        <p class="description --textbody ">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Feugiat nulla suspendisse tortor aene.
+                        </p>
+                    </div>
+                     <a target="_blank" href="https://cfdcircle.vn/" class="--text-btn --btn-main --white-btn">Download App</a>
+                </div>
+                <picture class="scexplore__img">
+                    <!-- <source media="(max-width: 992px)" srcset="img/two-iphone-crop-mobile" /> -->
+                    <img src="img/two-iphone-crop.png" alt="" class="laptop" />
+                </picture>
+            </div>
+        </section>
+
+        <!-- Section Testimonials -->
+        <section class="sctestimonials">
+            <div class="container">
+                <div class="textbox">
+                    <h2 class="heading --h2">What our users say?</h2>
+                    <a target="_blank" href="https://cfdcircle.vn/" class="buttons__main --text-btn --btn-main">Download App</a>
+                </div>
+            </div>
+            <div class="blur-img">
+                <img src="img/blur-earth.png" alt="">
+            </div>
+            <div class="card__list">
+                <div class="card__list-item">
+                    <div class="testimonial --textbody">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo dolor fermentum dignissim et pellentesque egestas
+                    mauris, faucibus. Tellus nisi amet non at phasellus faucibus senectus in”
+                    </div>
+                    <div class="author">
+                        <div class="author__img">
+                            <img src="img/author-1.png" alt="" class="author__img-icon">
+                        </div>
+                        <div class="author__info">
+                            <div class="name --author">John carter</div>
+                            <div class="company --author --detail">Role, Company</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card__list-item">
+                    <div class="testimonial --textbody">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo dolor fermentum dignissim et pellentesque egestas
+                        mauris, faucibus.”
+                    </div>
+                    <div class="author">
+                        <div class="author__img">
+                            <img src="img/author-2.png" alt="" class="author__img-icon">
+                        </div>
+                        <div class="author__info">
+                            <div class="name --author">John carter</div>
+                            <div class="company --author --detail">Role, Company</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card__list-item">
+                    <div class="testimonial --textbody">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo dolor fermentum dignissim et pellentesque egestas
+                    mauris, faucibus. Tellus nisi amet non at phasellus faucibus senectus in”
+                    </div>
+                    <div class="author">
+                        <div class="author__img">
+                            <img src="img/author-1.png" alt="" class="author__img-icon">
+                        </div>
+                        <div class="author__info">
+                            <div class="name --author">John carter</div>
+                            <div class="company --author --detail">Role, Company</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card__list-item">
+                    <div class="testimonial --textbody">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo dolor fermentum dignissim et pellentesque egestas
+                    mauris, faucibus. Tellus nisi amet non at phasellus faucibus senectus in”
+                    </div>
+                    <div class="author">
+                        <div class="author__img">
+                            <img src="img/author-1.png" alt="" class="author__img-icon">
+                        </div>
+                        <div class="author__info">
+                            <div class="name --author">John carter</div>
+                            <div class="company --author --detail">Role, Company</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card__list-item">
+                    <div class="testimonial --textbody">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo dolor fermentum
+                        dignissim et pellentesque egestas
+                        mauris, faucibus.”
+                    </div>
+                    <div class="author">
+                        <div class="author__img">
+                            <img src="img/author-1.png" alt="" class="author__img-icon">
+                        </div>
+                        <div class="author__info">
+                            <div class="name --author">John carter</div>
+                            <div class="company --author --detail">Role, Company</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card__list-item">
+                    <div class="testimonial --textbody">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo dolor fermentum
+                        dignissim et pellentesque egestas
+                        mauris, faucibus.”
+                    </div>
+                    <div class="author">
+                        <div class="author__img">
+                            <img src="img/author-1.png" alt="" class="author__img-icon">
+                        </div>
+                        <div class="author__info">
+                            <div class="name --author">John carter</div>
+                            <div class="company --author --detail">Role, Company</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card__list-item --hidden">
+                    <div class="testimonial --textbody">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo dolor fermentum
+                        dignissim et pellentesque egestas
+                        mauris, faucibus.”
+                    </div>
+                    <div class="author">
+                        <div class="author__img">
+                            <img src="img/author-1.png" alt="" class="author__img-icon">
+                        </div>
+                        <div class="author__info">
+                            <div class="name --author">John carter</div>
+                            <div class="company --author --detail">Role, Company</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card__list-item --hidden">
+                    <div class="testimonial --textbody">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo dolor fermentum
+                        dignissim et pellentesque egestas
+                        mauris, faucibus.”
+                    </div>
+                    <div class="author">
+                        <div class="author__img">
+                            <img src="img/author-1.png" alt="" class="author__img-icon">
+                        </div>
+                        <div class="author__info">
+                            <div class="name --author">John carter</div>
+                            <div class="company --author --detail">Role, Company</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="card__list-item --hidden">
+                    <div class="testimonial --textbody">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo dolor fermentum
+                        dignissim et pellentesque egestas
+                        mauris, faucibus.”
+                    </div>
+                    <div class="author">
+                        <div class="author__img">
+                            <img src="img/author-1.png" alt="" class="author__img-icon">
+                        </div>
+                        <div class="author__info">
+                            <div class="name --author">John carter</div>
+                            <div class="company --author --detail">Role, Company</div>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- <div class="card__list-item --hidden">
+                    <div class="testimonial --textbody">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo dolor fermentum
+                        dignissim et pellentesque egestas
+                        mauris, faucibus.”
+                    </div>
+                    <div class="author">
+                        <div class="author__img">
+                            <img src="img/author-1.png" alt="" class="author__img-icon">
+                        </div>
+                        <div class="author__info">
+                            <div class="name --author">John carter</div>
+                            <div class="company --author --detail">Role, Company</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card__list-item --hidden">
+                    <div class="testimonial --textbody">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. In commodo dolor fermentum
+                        dignissim et pellentesque egestas
+                        mauris, faucibus.”
+                    </div>
+                    <div class="author">
+                        <div class="author__img">
+                            <img src="img/author-1.png" alt="" class="author__img-icon">
+                        </div>
+                        <div class="author__info">
+                            <div class="name --author">John carter</div>
+                            <div class="company --author --detail">Role, Company</div>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </section>
+
+        <!-- Section Start -->
+        <section class="scstart">
+            <div class="container">
+                <div class="scstart__info">
+                    <div class="textbox">
+                        <h2 class="heading --h2">Get started today</h2>
+                        <p class="description --textbody">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Feugiat nulla
+                            suspendisse tortor aene.</p>
+                    </div>
+                    <div class="information__text">
+                        <div class="information__text-item">
+                            <img src="img/icon-download.svg" alt="item-logo" class="item-logo">
+                            <p class="item-desc --textbody">Download app</p>
+                        </div>
+                        <div class="information__text-item">
+                            <img src="img/icon-account.svg" alt="item-logo" class="item-logo">
+                            <p class="item-desc --textbody">Create a free account</p>
+                        </div>
+                        <div class="information__text-item">
+                            <img src="img/icon-trading.svg" alt="item-logo" class="item-logo">
+                            <p class="item-desc --textbody">Start trading</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="scstart__video"  data-video-src="I3RnTyckxzc?si=6lre3BIbPHYwtkRf">
+                    <img src="img/img-video.png" alt="" class="video-img">
+                    <!-- <div class="circle-play" style="background: url('img/icon-play.svg');"></div> -->
+                    <svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="100" height="100" rx="50" fill="white" fill-opacity="0.2" />
+                        <path
+                            d="M40.9297 62.2345C40.9297 63.3895 42.1771 64.1139 43.1803 63.5413L65.2402 50.9515C66.2521 50.3741 66.2521 48.9152 65.2402 48.3377L43.1803 35.7479C42.1771 35.1754 40.9297 35.8998 40.9297 37.0548V62.2345Z"
+                            fill="white" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Browse -->
+        <section class="scbrowse">
+            <div class="container">
+                <div class="textbox --flex-space">
+                    <h2 class="heading --h2">Browse our latest news</h2>
+                    <p class="description --textbody ">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit non neque orci amet, amet .
+                    </p>
+                </div>
+                <div class="product__list">
+                    <div class="product__list-item">
+                        <a href="./blog.html" class="news-img">
+                            <img src="img/news-1.png" alt="#" />
+                        </a>
+                        <div class="textbox">
+                            <a class="tag-button --btn-products --text-tag" href="#" target="_blank">Products</a>
+                            <h3 class="title">
+                                <a href="./blog.html" class="heading --product">
+                                    The Basics about <br>Cryptocurrency
+                                </a>
+                            </h3>
+                            <p class="description --textbody">
+                                Lorem ipsum dolor sit ametero irseo, consectetur adipiscing elit. Scelerisque viverra donec diammeo.
+                            </p>
+                            <div class="author">
+                                <div class="author__img">
+                                    <img src="img/author-4.png" alt="" class="author__img-icon">
+                                </div>
+                                <div class="author__info">
+                                    <div class="name --author">Alex Turner</div>
+                                    <div class="company --author --detail">August 2, 2021</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product__list-item">
+                        <a href="./blog.html" class="news-img">
+                            <img src="img/news-2.png" alt="#" />
+                        </a>
+                        <div class="textbox">
+                            <a class="tag-button --btn-products --text-tag" href="#" target="_blank">Products</a>
+                            <h3 class="title">
+                                <a href="./blog.html" class="heading --product">
+                                    The Basics about <br>Cryptocurrency
+                                </a>
+                            </h3>
+                            <p class="description --textbody">
+                                Lorem ipsum dolor sit ametero irseo, consectetur adipiscing elit. Scelerisque viverra donec diammeo.
+                            </p>
+                            <div class="author">
+                                <div class="author__img">
+                                    <img src="img/author-4.png" alt="" class="author__img-icon">
+                                </div>
+                                <div class="author__info">
+                                    <div class="name --author">Alex Turner</div>
+                                    <div class="company --author --detail">August 2, 2021</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product__list-item">
+                        <a href="./blog.html" class="news-img">
+                            <img src="img/news-3.png" alt="#" />
+                        </a>
+                        <div class="textbox">
+                            <a class="tag-button --btn-products --text-tag" href="#" target="_blank">Products</a>
+                            <h3 class="title">
+                                <a href="./blog.html" class="heading --product">
+                                    The Basics about <br>Cryptocurrency
+                                </a>
+                            </h3>
+                            <p class="description --textbody">
+                                Lorem ipsum dolor sit ametero irseo, consectetur adipiscing elit. Scelerisque viverra donec diammeo.
+                            </p>
+                            <div class="author">
+                                <div class="author__img">
+                                    <img src="img/author-4.png" alt="" class="author__img-icon">
+                                </div>
+                                <div class="author__info">
+                                    <div class="name --author">Alex Turner</div>
+                                    <div class="company --author --detail">August 2, 2021</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a target="_blank" href="./" class="buttons__main --text-btn --grey-btn">View All Articles</a>
+            </div>
+        </section>
+
+        <!-- Section Download -->
+        <section class="scdownload">
+            <div class="container">
+                <div class="textbox --flex-space">
+                    <h2 class="heading --h2">Download our app</h2>
+                    <p class="description --textbody ">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit non neque orci amet, amet .
+                    </p>
+                </div>
+                <div class="scdownload__item">
+                    <div class="scdownload__item-iphone">
+                        <div class="textbox">
+                            <h2 class="heading --h2 --download-home">
+                                Download for iOS
+                            </h2>
+                            <p class="description --textbody ">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sed nulla integer in pellentesque tortor semper
+                                elementum. Felis.
+                            </p>
+                        </div>
+                        <a target="_blank" href="https://www.apple.com/vn/app-store/" class="--text-btn --btn-main --icon-btn">
+                            <img src="img/icon-apple.svg" alt="" class="icon-ios">
+                            App Store
+                        </a>
+                        <picture class="iphone-img">
+                            <!-- <source media="(max-width: 575px)" srcset="img/iphone-green-mobile.png" /> -->
+                            <img src="img/iphone-green.png" alt="" class="iphone-green" />
+                        </picture>
+                    </div>
+                    <div class="scdownload__item-iphone">
+                        <div class="textbox">
+                            <h2 class="heading --h2 --download-home">
+                                Download for Android
+                            </h2>
+                            <p class="description --textbody ">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sed nulla integer in pellentesque tortor semper
+                                elementum. Felis.
+                            </p>
+                        </div>
+                        <a target="_blank" href="https://play.google.com/store/games" class="--text-btn --btn-main --icon-btn">
+                            <img src="img/icon-android.svg" alt="" class="icon-ios">
+                            PLAY STORE
+                        </a>
+                        <picture class="iphone-img">
+                            <!-- <source media="(max-width: 575px)" srcset="img/iphone-pink-mobile.png" /> -->
+                            <img src="img/iphone-pink.png" alt="" class="iphone-pink" />
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- <div class="horizontal-bar"></div> -->
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <a href="index.html" class="header__logo">
+                    <img src="img/logo-header.svg" alt="Logo" />
+                </a>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/" target="_blank" class="social-icon">
+                        <img src="img/icon-instagram.svg" alt="">
+                    </a>
+                    <a href="https://www.facebook.com/" target="_blank" ="social-icon">
+                        <img src="img/icon-facebook.svg" alt="">
+                    </a>
+                    <a href="https://www.linkedin.com/" target="_blank" class="social-icon">
+                        <img src="img/icon-linkedin.svg" alt="">
+                    </a>
+                </div>
+            </div>
+            <div class="footer__middle">
+                <div class="footer__middle-left">
+                    <p class="footer-title --h3">menu</p>
+                    <div class="menu__list">
+                        <ul class="menu__list-item --btn-menu">
+                            <li><a href="index.html">home</a></li>
+                            <li><a href="about.html">about</a></li>
+                            <li><a href="pricing.html">pricing</a></li>
+                        </ul>
+                        <ul class="menu__list-item --btn-menu">
+                            <li><a href="tokens.html">tokens</a></li>
+                            <li><a href="blog.html">blog</a></li>
+                            <li><a href="contact.html">contact us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer__middle-right">
+                    <div class="textbox">
+                        <h3 class="heading --h3">Download our Application</h3>
+                        <p class="description --textbody --mb">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris sed nulla integer
+                        </p>
+                    </div>
+                    <div class="buttons">
+                        <a target="_blank" href="https://www.apple.com/vn/app-store/" class="--text-btn --btn-main --icon-btn">
+                            <img src="img/icon-apple.svg" alt="" class="icon-ios">
+                            app Store
+                        </a>
+                        <a target="_blank" href="https://play.google.com/store/games" class="--text-btn --btn-main --icon-btn">
+                            <img src="img/icon-android.svg" alt="" class="icon-ios">
+                            play store
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="copyright --copyright">© 2023 CFD Circle, Inc.</p>
+                <div class="backtotop">
+                    <img src="img/backtotop.svg" alt="backtotop-button" >
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="popupvideo">
+        <div class="popupvideo__inner">
+            <div class="popupvideo__inner-frame">
+                <iframe width="100%" height="100%" src="" title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="close__btn">
+                <img src="img/close-video.svg" alt="close-video">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Javascript -->
+    <script type="text/javascript" src="dest/jsmain.min.js"></script>
+    <script type="text/javascript" src="dest/main.js"></script>
+    <!-- <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script> -->
+
+</body>
+</html>

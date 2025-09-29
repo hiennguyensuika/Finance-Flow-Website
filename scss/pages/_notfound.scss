@@ -1,0 +1,37 @@
+.notfound{
+    height: 100vh;
+    background: var(--darkblue-cl);
+   
+    .scerror {
+        @include display-flex-center;
+        height: 100vh;
+
+        @include xxs{
+            padding-top: 110px;
+        }
+        
+        .scerror__title {
+            color: var(--blue-cl);
+            text-align: center;
+            margin-bottom: 13px;
+        }
+        
+        .textbox {
+            .description {
+                max-width: 557px;
+                // margin-top: 36px;
+                // padding-bottom: 40px;
+            }
+        }
+        .buttons {
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+            margin-top: 12px;
+
+            @include xxs{
+                @include display-flex-cl;
+            }
+        }
+    }
+}

@@ -1,0 +1,62 @@
+// Nav for Mobile
+.menumobile {
+    @include display-flex-center;
+    background: var(--darkblue-cl);
+    position: fixed;
+    width: 100vw;
+    height: -webkit-fill-available; // auto adjust height follow with screen
+    top: var(--height-header);
+    left: 0px;
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--duration);
+    z-index: 999;
+    @include transition(0.4s);
+
+    &.--active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .blur-img{
+        position: absolute;
+        max-width: initial;
+        width: 200%;
+        height: 200%;
+        z-index: -50;
+    }
+
+    .header__menu {
+        li a {
+            // font-size: 1.8rem;
+            color: var(--white-cl);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 45px;
+            position: relative;
+        }
+    
+        li a::after {
+            content: '';
+            height: 2px;
+            width: 40%;
+            bottom: -12px;
+            transform-origin: center;
+            background: var(--white-cl);
+            position: absolute;
+            transform: scaleX(0);
+            transition-property: transform;
+            transition-duration: 0.4s;
+            transition-timing-function: cubic-bezier(0.17, 0.67, 0.83, 0.67);
+        }
+    
+        li a:hover::after {
+            transform: scaleX(1);
+        }
+    }
+
+    .header__button{
+        margin-top: 30px;
+    }
+}

@@ -1,0 +1,114 @@
+.blogpost{
+    .main{
+        .scinformation{
+            // padding: 180px 120px 58px 120px;
+            padding: 180px 0px 58px 0px;
+            // margin-top: 130px;
+
+            @include xs{
+                padding: 0px 0px 58px;
+            }
+            &__author{
+                .author{
+                    margin-bottom: 35px;
+                }
+                .textbox{
+                    .heading.--h1{
+                        @include sm{
+                            font-size: var(--fs-h2);
+                            line-height: var(--lh-h2);
+                            letter-spacing: var(--letter-spacing-h2);
+                        }
+                    }
+                }
+            }
+            .blogpost-img{
+                margin: 55px 0 45px;
+            }
+            &__post{
+                .heading.--h2{
+                    margin-bottom: 35px;
+                }
+                .description{
+                    margin-bottom: 15px;
+                }
+                h4{
+                    margin-top: 38px;
+                    margin-bottom: 21px;
+                }
+                ul{ 
+                    margin-bottom: 112px;
+                    @include md{
+                        margin-bottom: 0px;
+                    }
+
+                    li{
+                        position: relative;
+                        padding-left: 14px;
+                        margin-left: 14px;
+                        &::before {
+                            @include pseudo (6px, 6px, var(--white-cl));
+                            @include pseudo-round-icon;
+                        }
+                    }
+                }
+                figure{
+                    figcaption{
+                        // text-align: center;
+                        display: flex;
+                        justify-content: center;
+                        margin-top: 25px;
+                    }
+                }
+                &-quote{
+                    background: var(--navi-cl);
+                    padding: 40px 50px;
+                    border-radius: 30px;
+                    margin: 36px 0 11px;
+                }
+            }
+            &__media{
+                margin-top: 43px;
+                display: flex;
+                justify-content: flex-end;
+                span{
+                    padding-right: 18px;
+                    align-self: center;
+                }
+                .social{
+                    display: flex;
+                    gap: 12px;
+
+                    a{
+                        @include social-icon;
+                    }
+                }
+            }
+        }
+        .scpost{
+            padding: 135px 0px;
+            
+            @include md{
+                // padding: 135px 120px;
+                padding: 135px 0px;
+            }
+             @include sm{
+                padding: 80px 0px;
+            }
+            .textbox{
+            // margin-bottom: 56px;
+            
+                @include xxs{
+                    @include display-flex-cl;
+                    gap: 20px;
+                    .buttons__grey{
+                        width: 100%;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+}
+
+

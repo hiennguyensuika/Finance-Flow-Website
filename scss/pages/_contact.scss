@@ -1,0 +1,239 @@
+.main{
+    position: relative;
+    .blur-picture{
+        position: absolute;
+        top: 0;
+        right: 0;
+        transform: translate(40%, -45%);
+        z-index: -100;
+    }
+}
+.contact {
+    .blur-picture{
+        img{
+            max-width: initial;
+        }
+    }
+    .sccontact {
+        padding: 210px 0 120px;
+
+        @include sm {
+            padding-top: 145px;
+        }
+
+        .container {
+            .heading.--h1 {
+                margin-bottom: 55px;
+            }
+
+            .sccontact__top {
+                @include grid-12-columns;
+
+                &-left {
+                    grid-column: 1/9;
+                    gap: 30px;
+
+                    @include sm {
+                        grid-column: 1/13;
+                    }
+
+                    .contact__form {
+                        display: grid;
+                        grid-template-columns: repeat(2, 1fr);
+                        gap: 28px;
+                        margin-right: 64px;
+
+                        @include sm {
+                            grid-template-columns: 1fr 1fr;
+                            margin-right: auto;
+                        }
+
+                        @include xs {
+                            grid-template-columns: 1fr;
+                        }
+
+                        &-info {
+                            @include display-flex-cl;
+
+                            input {
+                                height: 68px;
+                                margin-bottom: 32px;
+                                // max-width: 364px;
+                                padding: 20.5px 25px;
+                                border-radius: 100px;
+                                background: var(--navi-cl);
+                                @include transition(0.4s);
+                                
+                                &::placeholder {
+                                    @include input;
+                                }
+                                &.--active{
+                                    border: 2px solid red;
+                                }
+                            }  
+
+                            textarea{
+                                margin-bottom: 32px;
+                                @include transition(0.4s);
+                            }
+
+                            .info-title.--h3 {
+                                margin-bottom: 13px;
+                            }
+
+                            &.--text {
+                                // display: grid;
+                                // grid-column: 1/3;
+                                width: calc(200% + 28px);
+
+                                @include sm {
+                                    width: 100%;
+                                }
+
+                                #fmessage {
+                                    resize: none;
+                                    height: 162px;
+                                    // grid-template-columns: 2fr;
+                                    border-radius: 14px;
+                                    background: var(--navi-cl);
+                                    padding: 20.5px 25px;
+                                    max-width: 757px;
+
+                                    &::placeholder {
+                                        @include input;
+                                    }
+                                    &.--active{
+                                    border: 2px solid red;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                &-right {
+                    grid-column: 9/13;
+
+                    @include sm {
+                        grid-column: 1/13;
+                        margin-top: 52px;
+                    }
+
+                    .textbox {
+                        .description {
+                            max-width: 430px;
+                        }
+                    }
+                }
+            }
+
+            .sccontact__bottom {
+                margin-top: 52px;
+
+                @include xxs {
+                    button {
+                        display: flex;
+                        width: 100%;
+                    }
+                }
+            }
+        }
+    }
+
+    .scaccordion {
+        padding: 0px 200px 118px;
+
+        @include md {
+            padding: 0px;
+            margin-bottom: 25px;
+        }
+
+        .accordiongroup {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .accordion-container {
+            position: relative;
+        }
+
+        .accordion {
+            background: var(--darkblue-cl);
+            cursor: pointer;
+            // padding: 30px;
+            padding: 24px 60px 24px 0px;
+            width: 100%;
+            text-align: left;
+            transition: 0.4s;
+            position: relative;
+            color: var(--white-cl);
+
+            .--active{
+                border-bottom: 1px solid var(--btn-cl-opacity);
+            }
+        }
+
+        .plus-icon {
+            width: 27px;
+            height: 2px;
+            background: var(--white-cl);
+            position: absolute;
+            right: 2%;
+            top: 50%;
+            transform: translateX(-50%);
+
+            &::after {
+                content: '';
+                width: 27px;
+                height: 2px;
+                display: block;
+                background: var(--white-cl);
+                transform: translateY(0) rotate(90deg);
+            }
+
+            &.--active {
+                // width: 25px;
+                display: block;
+
+                &::after {
+                    display: none;
+                }
+            }
+        }
+
+        .title-faqs {
+            text-align: center;
+            margin-bottom: 71px;
+        }
+
+        /* Add a background color to the button if it is clicked on (add the .active class with JS), and when you move the mouse over it (hover) */
+        // .active,
+        // .accordion:hover {
+        //     background-color: var(--blue-cl);
+        //     color: var(--white-cl);
+
+        //     .plus-icon {
+        //         background: var(--black-cl);
+
+        //         &::after {
+        //             background: var(--black-cl);
+        //         }
+        //     }
+        // }
+
+        .panel {
+            padding: 0px 18px 16px 0px;
+            background-color: var(--darkblue-cl);
+            display: none;
+            overflow: hidden;
+            border-bottom: 1px solid var(--btn-cl-opacity);
+        }
+    }
+}
+
+
+
+        
+
+

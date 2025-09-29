@@ -1,0 +1,107 @@
+.tokens{
+    .sctokens{
+        padding-top: 190px;
+        @include xxs{
+            padding-top: 130px;
+        }
+        .textbox{
+            @include display-flex-center;
+            flex-direction: column;
+
+            @include xxs{
+                display: initial;
+            }
+            .description{
+                max-width: 568px;
+                text-align: center;
+                @include xxs {
+                    text-align: initial;
+                }
+            }
+        }
+    }
+    .sccategory{
+        padding: 30px 0px 140px;
+        @include sm{
+            padding-bottom: 77px;
+        }
+        .container{
+            @include sm {
+                display: grid;
+                grid-template-columns: 1fr;
+                padding: 27px 17px;
+            }
+            .sccategory__coins.--mobile{
+                display: none;
+                @include sm{
+                    display: grid;
+                    tr {
+                        display: flex;
+                        gap: 20px;
+                        flex-direction: column;
+                        padding: 27px 0px;
+                        border-bottom: 1px solid var(--btn-cl-opacity);
+                    }
+                }
+            }
+        }
+        tr{
+            display: grid;
+            grid-template-columns: .95fr .95fr .85fr .85fr .35fr;
+            padding: 42px 0px;
+            border-bottom: 1px solid var(--btn-cl-opacity);
+
+            @include md{
+                grid-template-columns: 0.85fr 0.85fr 0.7fr 0.7fr 0.35fr;
+            }
+
+            @include sm{
+                display: none;
+            }
+
+            td{
+                align-self: center;
+            }
+            .description{
+                @include md{
+                    max-width: 250px;
+                }
+            }
+            .group{
+                display: flex;
+                gap: 15px;
+                align-items: center;
+                // padding-right: 135px;
+                
+                .symbol{
+                    padding: 6.5px 8.3px 7.5px 8.1px;
+                    background: var(--navi-cl);
+                    border-radius: 100px;
+                }
+            }
+            
+            .website{
+                a{
+                    text-decoration: 1px underline;
+                    text-underline-offset: 1.5px;
+                    color: var(--white-cl);
+
+                }
+            }   
+        }
+        .--token-category{
+            text-align: start;
+        }
+        .--textbody-small{
+            @include md{
+                font-size:  1.4rem;
+            }
+        }
+
+        @include sm{
+            tr:not(:first-child){
+                display:none;
+            }
+        }
+    }
+}

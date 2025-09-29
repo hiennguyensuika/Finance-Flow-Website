@@ -1,0 +1,159 @@
+@mixin display-flex-row{
+    display: flex;
+    flex-direction: row;
+}
+
+@mixin display-flex-cl {
+    display: flex;
+    flex-direction: column;
+}
+@mixin display-flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin display-flex-space-btw {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@mixin pseudo ($w,$h, $cl){
+    content: '';
+    width: $w;
+    height: $h;
+    background: $cl;
+    display: block;
+    position: absolute;
+}
+
+@mixin pseudo-round-icon{
+    border-radius: 100px;
+    top: 50%;
+    left: 0;
+    transform: translate(-50%, -50%);
+}
+
+@mixin header-after{
+    content: '';
+    height: 2px;
+    width: 100%;
+    background: var(--white-cl);
+    position: absolute;
+}
+
+@mixin transition($args) {
+    transition: $args;
+    -webkit-transition: $args;
+    -moz-transition: $args;
+    -ms-transition: $args;
+    -o-transition: $args;
+}
+
+@mixin grid-12-columns{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: var(--gap);
+}
+
+@mixin grid-3-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--gap);
+}
+
+@mixin grid-1-column{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+@mixin navi-pagination-btn{
+    width: 36px;
+    height: 36px;
+    border-radius: 100px;
+    position: relative;
+    
+    a {
+        img {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    }
+}
+
+@mixin input{
+    color: var(--white-cl);
+    font-size: 18px;
+    line-height: 27px;
+    font-family: dsr;
+    letter-spacing: 0px;
+}
+
+@mixin overtext ($lines) {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: $lines;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+}
+
+@mixin transition-hover {
+    cursor: pointer;
+    transition: var(--duration);
+    --webkit-transition: var(--duration);
+    --o-transform: var(--duration);
+}
+
+@mixin social-icon{
+    width: 36px;
+    height: 36px;
+    background: var(--grey-lighter-opacity);
+    border-radius: 100%;
+    @include display-flex-center;
+
+    &:hover {
+        background: var(--blue-cl);
+    }
+}
+
+//Desktop
+@mixin lg {
+    @media screen and (max-width: 1440px) {
+        @content;
+    }
+}
+
+@mixin md {
+    @media screen and (max-width: 1199.98px) {
+        @content;
+    }
+}
+
+//Tablet
+@mixin sm {
+    @media screen and (max-width: 991.98px) {
+        @content;
+    }
+}
+
+//Mobile
+@mixin xs {
+    @media screen and (max-width: 767.98px) {
+        @content;
+    }
+}
+
+@mixin xxs {
+    @media screen and (max-width: 575.98px) {
+        @content;
+    }
+}
+
+@mixin xxxs {
+    @media screen and (max-width: 375.98px) {
+        @content;
+    }
+}

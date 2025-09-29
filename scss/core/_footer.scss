@@ -1,0 +1,148 @@
+.footer {
+    background: var(--navi-cl);
+    padding: 55px 0 20px 0;
+    // height: 684px;
+
+    @include xxs {
+        @include display-flex-cl;
+        gap: 24px;
+    }
+    &__top {
+        @include display-flex-space-btw;
+        margin-bottom: 90px;
+
+        .social-icons {
+            display: flex;
+            gap: 12px;
+
+            a{
+                @include social-icon;
+                
+                // img{
+                //     @include display-flex-center;
+                // }
+            }
+        }
+
+        @include xxs{
+            @include display-flex-cl;
+            gap: 24px;
+            margin-bottom: 0px;
+        }
+    }
+    &__middle{
+        display: grid;
+        grid-template-columns: repeat(12 , 1fr);
+        padding-bottom: 125px;
+        border-bottom: 1px solid var(--grey-lighter-opacity);
+        &-left{
+            .footer-title{
+                padding-bottom: 35px;
+                border-bottom: 1px solid var(--white-cl);
+            }
+            grid-column: 1/4;
+            .menu__list{
+                margin-top: 37px;
+                @include display-flex-space-btw;
+                &-item{
+                    li{
+                        margin-bottom: 24px;
+                        a:hover{
+                            color: var(--blue-cl);
+                            font-family: dsb;
+                            @include transition(0.4s)
+                        }
+                    }
+                }
+              
+                @include xs{
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    margin-bottom: 55px;
+                }
+            }
+        }
+           
+        &-right{
+            grid-column: 8/13;
+            background: var(--btn-cl-opacity);
+            border-radius: var(--bd-radius);
+            padding: 50px 40px 44px 35px;
+
+            .buttons{
+                display: flex;
+                // flex-direction: column;
+                gap: var(--gap-box);
+
+                a{
+                    &:hover{
+                        background: var(--grey-lighter-opacity);
+                    }
+                }
+            
+                @media (max-width: 1230px){
+                    @include display-flex-cl;
+                    gap: var(--gap-box);
+            
+                    a {
+                        width: 100%;
+                    }
+                }
+                @media (max-width: 282px){
+                    a {
+                        padding: 0px 12px;
+                    }
+                }
+            }
+        }
+        @include xs{
+            @include display-flex-cl;
+            margin-top: 58px;
+            padding-bottom: 30px;
+        }
+    }
+    &__bottom{
+        @include display-flex-space-btw;
+        padding-top: 20px;
+    
+        .backtotop{
+            width: 50px;
+            height: 50px;
+            background: var(--blue-cl);
+            bottom: 1%;
+            right: clamp(var(--gap-backtotop), calc((100% - 1198px)/2), 99999px); // It must be 3 value - Min Prefer Max Value to work
+            border-radius: 100%;
+            position: fixed;
+            cursor: pointer;
+            // z-index: 900;
+
+            &:hover{
+                background: var(--grey-lighter-opacity);
+            }
+        
+            img{
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+            }
+
+            @media (min-width: 1296px) and (max-width: 1366px){
+                right: clamp(var(--gap-backtotop), var(--gap-backtotop), 99999px);
+            }
+
+            @media (min-width: 1500px) and (max-width: 2560px){
+                right: clamp(var(--gap-backtotop), var(--gap-backtotop), 99999px);
+            }
+        }
+        @include xxs{
+            justify-content: center;
+            .copyright{
+                padding-bottom: 58px;
+            }
+            .backtotop{
+                display: none;
+            }
+        }
+    }
+}

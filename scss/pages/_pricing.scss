@@ -1,0 +1,87 @@
+.pricing{
+    .main{
+        .scpricing {
+            padding-top: 165px;
+            padding-bottom: 220px;
+
+            @include xxs{
+                padding-top: 128px;
+                padding-bottom: 80px;
+            }
+
+            .description{
+                max-width: 570px;
+                padding-bottom: 10px;
+            }
+
+            &__list{
+                // display: grid;
+                // grid-template-columns: repeat(4 , 1fr);
+                display: flex;
+                justify-content: space-between; 
+                margin:  33px 0px 48px;
+
+                &-item {
+                    gap: 22px;
+                    h3{
+                        @include display-flex-center;
+                    }
+                }
+
+                @include sm{
+                    display: grid;
+                    grid-template-columns: repeat(2, 1fr);
+                    gap: 38px;
+                }
+                @include xxs{
+                    @include grid-1-column;
+                }
+            }
+            .scpricing__package{
+                @include grid-3-columns;
+                    @include xs {
+                        @include grid-1-column;
+                    }
+                &-item{
+                    padding: 48px 30px 42px;
+                    background: var(--navi-cl);
+                    border-radius: var(--bd-radius);
+                    .textbox{
+                        .description{
+                            padding-bottom: 8px;
+                        }
+                    }
+                .feature__box{
+                    &-info{
+                        li{
+                            padding-left: 20px;
+                            position: relative;
+                            
+                            &::before{
+                            @include pseudo(6px, 6px, var(--blue-cl));
+                            @include pseudo-round-icon;
+                        }
+                        }
+                    }
+                }
+                    @include sm{
+                        a{
+                            width: max-content;
+                        }
+                    }
+                    @include xs{
+                        a{
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+            .buttons__main{
+                margin-top: 52px;
+                padding: 27px 32px;
+                height: 70px;
+                width: 100%;
+            }
+        }
+    }
+}
