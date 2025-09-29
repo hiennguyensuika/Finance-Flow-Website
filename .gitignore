@@ -1,4 +1,4 @@
-node_modules/
+node_modules/git commit -m "Initial commit with .gitignore"
 .sass-cache/
 .vscode/
 .DS_Store
